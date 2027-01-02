@@ -7,6 +7,5 @@ servers, and a verified bibliography. One HTML file, no build step, no framework
 The trial table and the paper feed refresh themselves every morning through a
 GitHub Action; everything else is curated by hand.
 
-Maintained by Arun Kumaran Anguraj Vadivel, Molecular Medicine, The Hospital
-for Sick Children, Toronto. It is a research reference, not
+Maintained by Arun Kumaran Anguraj Vadivel. It is a research reference, not
 medical advice.
